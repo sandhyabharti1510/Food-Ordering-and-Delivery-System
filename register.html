@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register - HungryAdda</title>
+<meta charset="UTF-8">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+/* BODY */
+body{
+    background:#f8f9fa;
+   background:url('food-bg2.jpg');
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    background: linear-gradient(90deg, #ff512f, #f09819);
+}
+
+/* LOGO */
+.logo-text{
+    font-family: 'Pacifico', cursive;
+    font-size:22px;
+}
+.hungry{color:orange;}
+.adda{color:#00ff9c;}
+.tagline{color:yellow; font-size:12px;}
+
+/* HERO */
+.hero{
+    
+    background-size: cover;
+    height: 250px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:30px;
+    font-weight:600;
+}
+
+/* SERVICE CARD */
+.service-card{
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    color: white;
+
+    /* 🔥 reverse navbar gradient */
+    background: linear-gradient(90deg, #f09819, #ff512f);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ICON */
+.icon{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.service-card h5{
+    font-weight: 600;
+}
+.service-card p{
+    font-size: 14px;
+}
+
+/* SECTION */
+.section{
+    padding: 50px 20px;
+}
+
+/* FORM CARD */
+.register-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* BUTTON */
+.btn-register {
+    background:#ff512f;
+    color: white;
+    border-radius: 25px;
+}
+.btn-register:hover {
+    background: #ff512f;
+}
+
+/* INPUT */
+.form-control {
+    border-radius: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+
+<a class="navbar-brand d-flex align-items-center" href="#">
+<img src="logo.jpg" width="45" class="me-2">
+
+<div>
+<div class="logo-text">
+<span class="hungry">Hungry</span><span class="adda">Adda</span>
+</div>
+<small class="tagline">Swad ka Adda</small>
+</div>
+
+</a>
+
+
+<div class="ms-auto">
+<a href="index.php" class="btn btn-light btn-sm me-2">Home</a>
+<a href="about.html" class="btn btn-light btn-sm me-2">About</a>
+<a href="contactpage.html" class="btn btn-dark btn-sm">Contact</a>
+</div>
+
+</div>
+</nav>
+
+<!-- REGISTER FORM -->
+<div class="container d-flex justify-content-center align-items-center" style="height: 90vh;">
+
+<div class="col-md-5">
+
+<div class="register-card">
+
+<h3 class="text-center text-danger mb-4"><b>Create Account 🍽️</b></h3>
+
+<form action="register.php" method="post">
+
+
+<div class="mb-3">
+<input type="id" name="id" class="form-control" placeholder="Id" required>
+</div>
+
+<div class="mb-3">
+<input type="text" name="name" class="form-control" placeholder="Full Name" required>
+</div>
+
+<div class="mb-3">
+<input type="email" name="email" class="form-control" placeholder="Email Address" required>
+</div>
+
+<div class="mb-3">
+<input type="password" name="password" class="form-control" placeholder="Password" required>
+</div>
+
+<div class="mb-3">
+<input type="text" name="phone" class="form-control" placeholder="Phone Number" required>
+</div>
+
+<div class="mb-3">
+<textarea name="address" class="form-control" placeholder="Address" required></textarea>
+</div>
+
+<button type="submit" class="btn btn-register w-100">Register</button>
+
+</form>
+
+<p class="text-center mt-3">
+Already have an account? <a href="loginportal.html" class="text-danger">Login</a>
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
